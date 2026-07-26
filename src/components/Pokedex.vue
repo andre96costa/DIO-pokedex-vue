@@ -1,20 +1,21 @@
 <template>
     <div class="pokedex">
         <TopPanel />
-        <!-- <LeftPanel class="pokedex--left" />
-        <Divider />
+        <LeftPanel class="pokedex--left" />
+        <!-- <Divider />
         <RightPanel class="pokedex--right" /> -->
     </div>
 </template>
 
 <script>
+import LeftPanel from './LeftPanel/LeftPanel.vue';
 import TopPanel from './TopPanel/TopPanel.vue';
 
 export default {
     name: 'Pokedex',
     components: {
         TopPanel,
-        // LeftPanel,
+        LeftPanel,
         // Divider,
         // RightPanel
     }
