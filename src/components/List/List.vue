@@ -1,5 +1,5 @@
 <template>
-    <ul class="list text--white">
+    <ul class="list text--white bg--black">
 
     </ul>
 </template>
