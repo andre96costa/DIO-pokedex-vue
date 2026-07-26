@@ -7,8 +7,9 @@ module.exports = defineConfig({
     loaderOptions: {
       sass: {
         additionalData: `
-          @import "@/styles/funcitons";
+          @import "@/styles/functions";
           @import "@/styles/colors";
+          @import "@/styles/variables";
         `
       }
     }
