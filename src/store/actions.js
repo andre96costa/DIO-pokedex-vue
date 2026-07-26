@@ -19,6 +19,7 @@ export default {
 			setListHasError(false);
 
 			const pokemonsList = await PokeAPI.getPokemons({ limit: state.limit, offset: state.offset });
+			console.log('pokemonsList', pokemonsList);
 
 			if (pokemonsList?.results?.length) {
 				const prepareInfo = pokemonsList.results.map(item => PokeAPI.getPokemonByName(item.name));

@@ -5,7 +5,7 @@ const OFFSET = 0;
 
 export default Vue.observable({
     list: [],
-    tempList: [],
+    tmpList: [],
     listHasNext: false,
     listHasCompleted: false,
     listHasError: false,

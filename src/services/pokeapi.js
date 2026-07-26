@@ -1,5 +1,10 @@
 import axios from '@/axios';
 
-export const getPokemons = ({limit, offset}) => axios.get(`/pokemon?limit=${limit}&offset=${offset}`);
+const getPokemons = ({ limit = 25, offset = 0 }) => axios.get(`/pokemon?limit=${limit}&offset=${offset}`);
 
-export const getPokemonByName = (name) => axios.get(`/pokemon/${name}`);
+const getPokemonByName = name => axios.get(`/pokemon/${name}`);
+
+export default {
+	getPokemons,
+	getPokemonByName,
+};
